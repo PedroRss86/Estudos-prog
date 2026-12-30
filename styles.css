@@ -1,0 +1,225 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #25272A;
+}
+
+.logo {
+
+    margin: 50px 100px;
+    border: 2px solid #ffffff;
+    border-radius: 1px;
+    box-shadow:
+        0 0 5px #ffffff,
+        0 0 10px #ffc400,
+        0 0 20px #fff200,
+        0 0 40px #ff8800;
+
+        display: inline-block;
+        cursor: pointer;
+
+}
+
+header {
+    padding: 50px;
+    font-family: "Metal Mania", system-ui;
+    font-size: 50px;
+    cursor: pointer;
+    color:#000000;
+    text-shadow: 0 0 8px #716565, 0 0 16px #fff200;
+}
+
+a {
+    margin-right: 50px;
+    user-select: none;
+    color: inherit;
+    text-decoration: none;
+}
+
+.band {
+    width: 70%;
+    margin: 100px 50px;
+}
+
+.title {
+    font-family: "Metal Mania", system-ui;
+    font-size: 70px;
+    font-weight: 300px;
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+
+h1 {
+    color:#ff0000;
+}
+
+h2 {
+    color:#e4c370;
+}
+
+p {
+    font-family: "Caudex", serif;
+    width: 800px;
+    margin-left: 150px;
+    margin-bottom: 100px;
+    font-size: 30px;
+    font-weight: 300;
+    color:#ffffff;
+    text-align: center;
+}
+
+iframe {
+    width: 1120px;
+    height: 630px;
+    margin-left: 25%;
+    border: 10px solid #ffffff;
+
+}
+
+section {
+    display: flex;
+    gap: 30px;
+    padding-top: 50px;
+}
+
+.coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 500px;
+    height: calc(100vh - 100px);
+}
+
+.up {
+    flex: 1; /* preenche o que sobrar */
+    background: #660303;
+}
+
+.container, .container3, .container5, .container7 {
+    background: #89878a;
+}
+
+.container2, .container4, .container6 {
+    background: #454248;
+}
+
+.container  { height: calc(50vh - 100px); } /* antes: 100vh */
+.container2 { height: calc(50vh - 100px); }
+.container3 { height: calc(50vh - 100px); }
+.container4 { height: calc(50vh - 100px); }
+.container5 { height: calc(50vh - 100px); }
+.container6 { height: calc(60vh - 100px); } /* antes: 100vh */
+.container7 { height: calc(70vh - 100px); }
+
+.guitar {
+    width: 400px;
+    height: 200px;
+    rotate: -90deg;
+}
+
+.guitar2 {
+    width: 400px;
+    height: 200px;
+    rotate: -90deg;
+}
+
+.bass {
+     width: 400px;
+    height: 200px;
+    rotate: -90deg;
+}
+
+.guitar3 {
+    width: 400px;
+    height: 200px;
+    rotate: -90deg;
+}
+
+.drums {
+    width: auto;
+    height: auto;
+}
+
+
+
+h3 {
+    font-family: "Caudex", serif;
+    font-size: 60px;
+    font-weight: bolder;
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 30px;
+    margin-bottom: 70px;
+    color:#ffffff;
+}
+
+/* 
+para preencher toda uma coluna com a imagem
+no HTML 
+
+<div class="coluna">
+    <img src="./foto1.jpg" alt="Descrição da foto 1">
+    <div class="up"></div>
+    <div class="container"></div>
+</div>
+
+aqui no CSS: 
+
+.coluna {
+    position: relative;  acrescente ao .coluna que já existe 
+} 
+.coluna > img {
+    position: absolute;
+    inset: 0;           encosta nos quatro lados 
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   preenche sem distorcer 
+} */
+
+h4 {
+    font-family: "Caudex", serif;
+    font-size: 60px;
+    font-weight: bolder;
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 50px;
+    margin-bottom: 70px;
+    color:#ffffff;
+}
+
+.galeria {
+     width: 100vw;
+    height: 80vh;
+    background-color: #660303;
+}
+
+.tour {
+      width: 90vw;
+    height: 80vh;
+      display: block;
+    margin: 0 auto;
+}
+
+h5 {
+    font-family: "Caudex", serif;
+    font-size: 60px;
+    font-weight: bolder;
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 50px;
+    margin-bottom: 70px;
+    color:#ffffff;
+}
+
+.live {
+       width: 80vw;
+    height: 70vh;
+    display: block;
+    margin: 0 auto;
+    
+}
